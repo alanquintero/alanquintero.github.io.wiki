@@ -1,13 +1,13 @@
-HTML5
+* HTML5
 
-CSS3
+* CSS3
 
-Node.js
+* Node.js
 
-Bootstrap
+* Bootstrap
 
-Javascript
+* Javascript
 
-jQuery
+* jQuery
 
-AWS
+* AWS
