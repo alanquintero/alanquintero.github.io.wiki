@@ -1,5 +1,5 @@
-Welcome to the Alan Quintero Website wiki!
+Alan Quintero – Software Engineer
 
-My Personal Website
+Welcome to my personal website! Here you can find information about my projects, experience, and interests. I specialize in Android development and backend engineering, and I love building efficient and user-friendly applications.
 
-Link: http://alanquintero.com.mx/
+Check out my work and portfolio here: https://alanquintero.github.io/
